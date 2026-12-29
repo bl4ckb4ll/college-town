@@ -1,0 +1,17 @@
+source_id	service_date	meal	station	menu_item_id	food_name	source_file_sha256
+gf-2026-11-18-dinner	2026-11-18	dinner	Plat Du Jour	205540732	Moroccan Skillet Chicken w/Pine Nuts	9cfdc5f0b1b920a05d6358d4149871e23b54b8190225860f3adcf689816642b1
+gf-2026-11-18-dinner	2026-11-18	dinner	Vegan Station	205540736	Bayou Bean Burger (V)	9cfdc5f0b1b920a05d6358d4149871e23b54b8190225860f3adcf689816642b1
+gf-2026-11-18-dinner	2026-11-18	dinner	Gluten Free Station	205540749	Moroccan Skillet Chicken w/Pine Nuts	9cfdc5f0b1b920a05d6358d4149871e23b54b8190225860f3adcf689816642b1
+gf-2026-11-18-dinner	2026-11-18	dinner	Halal Station	205540753	Moroccan Skillet Chicken w/Pine Nuts	9cfdc5f0b1b920a05d6358d4149871e23b54b8190225860f3adcf689816642b1
+gf-2026-11-18-dinner	2026-11-18	dinner	Kosher Style Station	205540756	Moroccan Skillet Chicken w/Pine Nuts	9cfdc5f0b1b920a05d6358d4149871e23b54b8190225860f3adcf689816642b1
+gf-2026-11-18-lunch	2026-11-18	lunch	Soup of The Day (Vegan)	205179170	Squash Bisque (V)	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-18-lunch	2026-11-18	lunch	Plat Du Jour	205179172	Curried Pork Meatballs	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-18-lunch	2026-11-18	lunch	Vegan Station	205179176	Tempura Vegetables with Tofu (V)	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-18-lunch	2026-11-18	lunch	Vegan Station	205179177	Tempura Dipping Sauce (V)	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-18-lunch	2026-11-18	lunch	Halal Station	211910840	Mongolian Beef	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-18-lunch	2026-11-18	lunch	Kosher Style Station	211910842	Mongolian Beef	b7a1d7a62a3769e22a587c1a6bd93e8958526948c48c6346ae4a2edfdb328cac
+gf-2026-11-29-lunch	2026-11-29	lunch	Soup of The Day	205180991	Parmesan, Kale, and Pork Sausage Soup	6f0da6d23464db2d47c5d700fd20e9a052f05b3b6a185906c6c7f1c9e129987f
+gf-2026-11-29-lunch	2026-11-29	lunch	Plat Du Jour	205180997	Pork Sausage Links	6f0da6d23464db2d47c5d700fd20e9a052f05b3b6a185906c6c7f1c9e129987f
+gf-2026-11-29-lunch	2026-11-29	lunch	Vegan Station	205181003	Red Thai Curry with Squash and Chickpeas (V)	6f0da6d23464db2d47c5d700fd20e9a052f05b3b6a185906c6c7f1c9e129987f
+gf-2026-11-29-lunch	2026-11-29	lunch	Gluten Free Station	205181018	Red Thai Curry with Squash and Chickpeas (V)	6f0da6d23464db2d47c5d700fd20e9a052f05b3b6a185906c6c7f1c9e129987f
+gf-2026-11-29-lunch	2026-11-29	lunch	Gluten Free Station	205181019	Pork Sausage Links	6f0da6d23464db2d47c5d700fd20e9a052f05b3b6a185906c6c7f1c9e129987f

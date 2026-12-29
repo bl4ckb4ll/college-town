@@ -1,0 +1,34 @@
+[
+  {
+    "id": "IMG-GRIN-YOUNKER",
+    "place": "Grinnell",
+    "subject": "Younker Hall at Grinnell College",
+    "caption": "Red-brick buildings around a lawn, with a white tent in front and an arched passageway behind it.",
+    "author": "Mattsjc",
+    "photographed_on": "2023-06-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Younker_Hall_at_Grinnell_College_in_Grinnell,_Iowa.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Younker_Hall_at_Grinnell_College_in_Grinnell,_Iowa.png",
+    "source_sha256": "51322dbf120a6582559388e9606e43345b3759d4bede00c5d6adc20506850031",
+    "file": "commons/grinnell-younker-2023.jpg",
+    "file_sha256": "6225ddea602c3c2cd9c376ce5c480555892c2a4a8f9b23923c6f0389cbbcbf98",
+    "alterations": "Resized proportionately to 960 × 720 px and encoded in JPEG, quality 85. No crop."
+  },
+  {
+    "id": "IMG-FSU-REYNOLDS",
+    "place": "Tallahassee",
+    "subject": "Reynolds and Jennie Murphree residence halls at Florida State",
+    "caption": "A street-level view of brick residence halls behind mature trees, beside a sidewalk and parked cars.",
+    "author": "Sirberus",
+    "photographed_on": "2007-06-16",
+    "license": "Released into the public domain by its author",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Florida_State_University_residence_halls.JPG#Licensing",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Florida_State_University_residence_halls.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Florida_State_University_residence_halls.JPG",
+    "source_sha256": "f2b7638dac54045ed1f978cd7f043d50e3868b87ee43c919c8da3882183fd9a6",
+    "file": "commons/fsu-reynolds-murphree-2007.jpg",
+    "file_sha256": "a64dca2f2178fc6c98bbf2920fd70f7f81c33ba321f935219b9aef5b31033827",
+    "alterations": "Resized proportionately to 960 × 720 px and encoded in JPEG, quality 85. No crop."
+  }
+]
