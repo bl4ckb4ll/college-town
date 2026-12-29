@@ -30,3 +30,7 @@ They are indicators, not standalone demographic evidence. The larger claim—col
 Do not photograph or identify individual students merely to guess their wealth. Do not treat everyone in a college town as a student. Do not claim that the presence of one expensive restaurant establishes the class composition of an institution.
 
 The strongest presentation is a paired local record: an expensive item or apartment alongside student family-income data, worker wages, and rent burden from the same place and period.
+
+## Repeating a college-town profile
+
+Keep an append-only dated evidence directory. Record each source URL, publisher, service or lease term, location, retrieval date and evidence locator. Save a separate observation for a posted charge, market offer, calculated share, budget allowance and reported payment. Keep sampled spending separate from institution-level family background. The [November 2026 pilot](evidence/2026-11-29/README.md) gives the source schema, selection rules, photo policy and replay procedure.

@@ -1,0 +1,11 @@
+observation_id	address_or_property	bedrooms	baths	rent_basis	asking_usd	assumed_occupants_for_split	advertised_start	advertised_end	term	deposit_usd	other_fees_usd_and_basis	utilities_or_services	conditions
+GR-20261129-006	1220 6th Ave		2 shared	room/month	775					775		utilities and internet included	furnished bedroom; short or long term
+GR-20261129-007	612 Prairie St	3	2	house/month	1250	3				1250		tenant pays utilities, lawn and snow	adjoining downstairs bedrooms
+GR-20261129-009	1425 5th Ave	3	1	house/month	1200	3			12 months		25 background check	usage and fees may be extra	available in source; no calendar date for availability
+GR-20261129-011	1120 Broad St #2	3	2	unpublished			2027-07-01						separate unit
+GR-20261129-011	1120 Broad St #4	3	1	unpublished			2027-06-01						separate unit; same street address
+TLH-20261129-012	852 Dent St	4	2	house/month	1600	4	2026-12-01		source also says one year			yard and pest included	introductory; ad quotes $1800 at renewal in July 2027
+TLH-20261129-006	1813 Honeysuckle Dr	3	1	house/month	1800	3	2027-08-18			1800	99 application, payer basis unknown		advertised future move-in
+TLH-20261129-009	215 Bamboo Dr	5	2	house/month	2500	5	2027-08-18			2500	99 application, payer basis unknown	lawn service included	occupancy approval not verified
+TLH-20261129-016	Redpoint Tallahassee	4	4	person/installment	665		2027-08-12	2028-07-19	12 installments		30 application; annual admin 150 with approved guarantor or 550	internet and trash included	individual contract; optional furnishings 35/installment
+TLH-20261129-019	700 N Woodward Ave	4	4.5	person/installment	979		2026-08-21						historic phase 2 quote; November vacancy unconfirmed

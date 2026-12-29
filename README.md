@@ -39,3 +39,11 @@ Prices change. A search snippet is a lead, not durable evidence. Do not infer a 
 2. Identify and verify the specific Providence sandwich priced at or near $30.
 3. Preserve current listings for apartments marketed to students at or above $2,500/month.
 4. Pair these with institutional enrollment-by-family-income data, local wages, rent burden, and university real-estate expansion.
+
+## Grinnell and Tallahassee
+
+The November 29, 2026 profiles follow students from housing and dining contracts to rented houses, local menus, groceries and reported purchases.
+
+- [Grinnell, Iowa](places/grinnell.md)
+- [Tallahassee, Florida](places/tallahassee.md)
+- [Comparison and dated source records](evidence/2026-11-29/README.md)
